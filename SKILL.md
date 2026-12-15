@@ -4,6 +4,8 @@ description: Conversational, adaptive cycling planning that asks for missing dat
 ---
 # Pro Cycling Workouts
 
+水陆双项（先游后跑）备赛按 [Aquathlon Training](skills/aquathlon-training/SKILL.md) 执行。
+
 通过提问理解用户目标、实际训练、时间与恢复，再共同确定可执行的骑行计划。数据逐步补齐，计划随反馈调整；职业课表只是可选的结构参考。支持阶段安排、周课表、Intervals.icu文本、负荷与补给估算，不用固定功体比分档决定用户该做多少训练。
 
 这是持续规划循环，不是一次性课表：询问目标和周负荷/分布偏好 → 排课与估算 → 当天反馈/RPE → 修订未来计划 → 保存续接记录。资源按需读取：周TSS/极化/能量见 [负荷与分布](references/load-and-distribution.md)，图片新课见 [图片课表库](references/image-workouts.md)，训练后反馈见 [反馈循环](references/feedback-loop.md)。
