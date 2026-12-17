@@ -4,6 +4,8 @@ description: Conversational, adaptive cycling planning that asks for missing dat
 ---
 # Pro Cycling Workouts
 
+水陆双项（先游后跑）备赛按 [Aquathlon Training](skills/aquathlon-training/SKILL.md) 执行。
+
 通过提问理解用户目标、实际训练、时间与恢复，再共同确定可执行的骑行计划。数据逐步补齐，计划随反馈调整；职业课表只是可选的结构参考。支持阶段安排、周课表、Intervals.icu文本、负荷与补给估算，不用固定功体比分档决定用户该做多少训练。
 
 这是持续规划循环，不是一次性课表：询问目标和周负荷/分布偏好 → 排课与估算 → 当天反馈/RPE → 修订未来计划 → 保存续接记录。资源按需读取：周TSS/极化/能量见 [负荷与分布](references/load-and-distribution.md)，图片新课见 [图片课表库](references/image-workouts.md)，训练后反馈见 [反馈循环](references/feedback-loop.md)。
@@ -86,6 +88,8 @@ description: Conversational, adaptive cycling planning that asks for missing dat
 ### 3. 由目标选择刺激与课表结构
 
 先确定这节课服务的能力、可完成剂量、地形和恢复成本，再选择简洁可执行的结构。可自编课表、借鉴普通训练结构，或按需读取 [图片课表库](references/image-workouts.md) 与 [历史职业课表结构](references/legacy-workout-examples.md)；不要求每个计划都出现Pro课表。
+
+用户要 Jonas 缩放课、赛后冬训模板或对应的 Intervals.icu 文本时，读取 [Jonas 一周缩放版](references/jonas-scaled-week.md)。按恢复和当前负荷选择单课及组数。
 
 来源长版本、压缩示例和旧计算器输出都是参考。可改变间歇长度、次数、恢复、前后耐力段或训练形式，也可完全不用某个模板；解释调整与目标/训练史的关系。不要因为功体比高就照搬长课，也不要因为功体比低就机械削减固定百分比。
 
