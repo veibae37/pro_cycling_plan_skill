@@ -89,6 +89,8 @@ description: Conversational, adaptive cycling planning that asks for missing dat
 
 先确定这节课服务的能力、可完成剂量、地形和恢复成本，再选择简洁可执行的结构。可自编课表、借鉴普通训练结构，或按需读取 [图片课表库](references/image-workouts.md) 与 [历史职业课表结构](references/legacy-workout-examples.md)；不要求每个计划都出现Pro课表。
 
+用户要 Jonas 缩放课、赛后冬训模板或对应的 Intervals.icu 文本时，读取 [Jonas 一周缩放版](references/jonas-scaled-week.md)。按恢复和当前负荷选择单课及组数。
+
 来源长版本、压缩示例和旧计算器输出都是参考。可改变间歇长度、次数、恢复、前后耐力段或训练形式，也可完全不用某个模板；解释调整与目标/训练史的关系。不要因为功体比高就照搬长课，也不要因为功体比低就机械削减固定百分比。
 
 使用个人可验证的功率/RPE/心率依据。常规FTP分区、乳酸阈值与来源课表名称分别解释；旧材料中80–85%FTP的“LT1/Z2”不代表个人实测LT1。展开后重新核算时长、TSS和能量，不沿用图片上的总数。
